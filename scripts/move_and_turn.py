@@ -7,6 +7,8 @@ from std_srvs.srv import Trigger, TriggerResponse
 
 
 def start_move_and_turn_callback(req):
+
+    rospy.loginfo("Started move_and_turn node")
     move_start_time = rospy.Time.now()
     current_time = rospy.Time.now()
     elapsed_time = current_time - move_start_time
